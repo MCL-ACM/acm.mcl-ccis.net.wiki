@@ -1,7 +1,7 @@
 # 1. Accessing the Admin Panel
 ## A. Production Environment
 1. Visit acm.mcl-ccis.net/admin
-2. Login using your GitHub account
+2. Login using your GitHub account (You might have to send your email address to Job before you can login)
 3. Done! You can now manage the content of the website.
 
 ## B. Development Environment
