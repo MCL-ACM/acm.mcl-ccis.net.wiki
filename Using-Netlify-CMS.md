@@ -34,4 +34,4 @@ export default function Page({data}){
     return <div>{data.event.title}</div>
 }
 ```
-For more information see see [the documentation](https://www.gatsbyjs.com/docs/how-to/querying-data/page-query/)
+For more information, see [the documentation](https://www.gatsbyjs.com/docs/how-to/querying-data/page-query/)
