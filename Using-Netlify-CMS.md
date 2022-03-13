@@ -20,7 +20,7 @@ For more information about using Netlify CMS in a local git repository, see [the
 // --- Page.js ---
 import * as React from "react"
 
-// Make sure that your query name is complete
+// Make sure that your query name is unique
 export const query = graphql`
     query GetEvents{
         event{
