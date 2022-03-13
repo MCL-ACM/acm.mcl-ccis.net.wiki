@@ -12,7 +12,7 @@
 For more information about using Netlify CMS in a local git repository, see [the documentation](https://www.netlifycms.org/docs/beta-features/#working-with-a-local-git-repository)
 
 # 2. Getting content from the CMS
-1. Go to localhost:8000/___graphql
+1. Go to https://localhost:8000/___graphql
 2. Create and Test your Query
 3. Copy your query
 4. Export a constant named query with the value of the query. See the code below
