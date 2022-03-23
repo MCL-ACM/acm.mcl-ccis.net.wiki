@@ -5,7 +5,7 @@
 3. Done! You can now manage the content of the website.
 
 ## B. Development Environment
-1. Open the project folder in VS Code or in a terminal
+1. Open the project folder in VS Code or console/terminal (`cd <PATH to project folder>`)
 2. Run `gatsby develop`
 3. Open another terminal/console and run `npx netlify-cms-proxy-server` and install if needed
 4. Visit http://localhost:8000/admin
