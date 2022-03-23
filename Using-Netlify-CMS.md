@@ -5,7 +5,7 @@
 3. Done! You can now manage the content of the website.
 
 ## B. Development Environment
-1. Run gatsby develop
+1. Run `gatsby develop`
 2. Open another terminal/console and run `npx netlify-cms-proxy-server` and install if needed
 3. Visit http://localhost:8000/admin
 4. Done! You can now manage the content of the website.
