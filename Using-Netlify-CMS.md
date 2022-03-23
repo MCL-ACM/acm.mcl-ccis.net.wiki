@@ -35,7 +35,7 @@ export const query = graphql`
 `
 
 export default function Page({data}){
-    // we can now use the data from, the query like this
+    // we can now use the data from the query like this
     return <div>{data.event.title}</div>
 }
 ```
