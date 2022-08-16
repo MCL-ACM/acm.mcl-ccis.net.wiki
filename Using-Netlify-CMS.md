@@ -2,7 +2,7 @@
 ## A. Production Environment
 1. Visit acm.mcl-ccis.net/admin
 2. Login using your GitHub account (You might have to send your email address to Job before you can login)
-3. Done! You can now manage the content of the website.
+3. Done! You can now manage the content of the website. (Note: It takes 5-10 mins for the updates to reflect on the live website.)
 
 ## B. Development Environment
 1. Open the project folder in VS Code or console/terminal (`cd <PATH to project folder>`)
